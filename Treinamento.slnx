@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Treinamento/Treinamento.csproj" />
+  <Project Path="TreinamentoIfElse/TreinamentoIfElse.csproj" Id="218f6529-4b06-4385-941e-6ba9a4a0a3fe" />
+  <Project Path="TreinamentoSwitch/TreinamentoSwitch.csproj" Id="0e7d4e00-bdd5-45e6-80d8-a6e445d521c1" />
+</Solution>
